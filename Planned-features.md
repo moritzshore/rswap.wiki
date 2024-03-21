@@ -1,0 +1,4 @@
+* Make various functions such as `load_swap_output()` vectorized, ie. you can load the results of a whole scenario run with one command. should be rather 
+simple. 
+
+...
