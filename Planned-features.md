@@ -2,9 +2,22 @@
 
 * Make various functions such as `load_swap_output()` vectorized, ie. you can load the results of a whole scenario run with one command. should be rather 
 simple. 
-* Linux support
-* ~custom swap_exe path support~ Nope, see [problem](https://github.com/moritzshore/rswap/wiki/SWAP-errors#cut-off-paths)
+* Linux support 🔄 (*in progress*)
+* ~Parallel model runs~ ✔️
+* ~custom swap_exe path support~ ❌ Nope, see [problem](https://github.com/moritzshore/rswap/wiki/SWAP-errors#cut-off-paths)
 * Store SWAP.exe path in an environmental and then copy in the SWAP exe wherever the project is? More flexible, but slower.
 * perfect run_swap / run_swap_parallel interaction (swap.swp file par behavior)
+* Parameter scenario analysis (in parallel)
+* Vignettes (Sensitivity analysis)
+* Climate scenario vignette / infrastructure
+* further SWAPtools integration (plotting)
+* Autocalibration / PEST integration
+* Parsing support for all SWAP files, not just the main file.
+* Add support for multiple variables at differing depths for autoset_output
+* Add support for reading saved runs with differing output.
+* Add "exact variable matching" and stop removing "RAIN" in io.R melt_all_runs()
+* Renovate rswap_plot_multi() to accept any variable using the new system.
+* Load data into package environment, to prevent the need for constant re-loading. add force=T option to reload 🔄 (*in progress*)
+* Add a safety check to the parallel runs to make sure each directory is actually a SWAP setup.
 
 ...
