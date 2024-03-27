@@ -19,5 +19,5 @@ simple.
 * Renovate rswap_plot_multi() to accept any variable using the new system.
 * Load data into package environment, to prevent the need for constant re-loading. add force=T option to reload 🔄 (*in progress*)
 * Add a safety check to the parallel runs to make sure each directory is actually a SWAP setup.
-
+* Add runnable examples to all functions  🔄 (*in progress*)
 ...
