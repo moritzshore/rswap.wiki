@@ -32,3 +32,6 @@ swap.exe           00007FF705E4F8D4  Unknown               Unknown  Unknown
 KERNEL32.DLL       00007FF831A27344  Unknown               Unknown  Unknown
 ntdll.dll          00007FF831D026B1  Unknown               Unknown  Unknown
 ```
+## Locked files in parallel
+
+Currently rswap creates separate runs for every run to avoid file locking. It would be nice if the same input files could be used to run multiple runs. (This may be possible if I change the "working dir" parameter in the swap main file)...
