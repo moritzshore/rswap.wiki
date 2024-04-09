@@ -20,4 +20,10 @@ simple.
 * Load data into package environment, to prevent the need for constant re-loading. add force=T option to reload 🔄 (*in progress*)
 * Add a safety check to the parallel runs to make sure each directory is actually a SWAP setup.
 * Add runnable examples to all functions  🔄 (*in progress*)
-...
+* Add an error message for an incorrect observed variable name:
+```
+Error in `dplyr::left_join()` at rswap/R/stat.R:113:7:
+! Join columns in `x` must be present in the data.
+✖ Problem with `DATE`.
+```
+* ...
