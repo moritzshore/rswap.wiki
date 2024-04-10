@@ -26,4 +26,4 @@ Error in `dplyr::left_join()` at rswap/R/stat.R:113:7:
 ! Join columns in `x` must be present in the data.
 ✖ Problem with `DATE`.
 ```
-* ...
+* Replace the readme with an Rmarkdown generated HTML file for things like interactive plots??
