@@ -27,6 +27,7 @@ Error in `dplyr::left_join()` at rswap/R/stat.R:113:7:
 ✖ Problem with `DATE`.
 ```
 * Replace the readme with an Rmarkdown generated HTML file for things like interactive plots??
+* testing infrastructure with `testthat`
 
 #### Sensitvivity Analysis:
 * Sensitivity to an output parameter 
