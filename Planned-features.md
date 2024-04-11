@@ -27,3 +27,7 @@ Error in `dplyr::left_join()` at rswap/R/stat.R:113:7:
 ✖ Problem with `DATE`.
 ```
 * Replace the readme with an Rmarkdown generated HTML file for things like interactive plots??
+
+#### Sensitvivity Analysis:
+* Sensitivity to an output parameter 
+* Multiparameter sensitivity ([Equifiniality](https://en.wikipedia.org/wiki/Equifinality))
