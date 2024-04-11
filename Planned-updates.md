@@ -1,4 +1,4 @@
-A list of planned features for rswap
+A list of planned improvements for rswap
 
 ## Features
 * Parsing support for all SWAP files, not just the main file.
