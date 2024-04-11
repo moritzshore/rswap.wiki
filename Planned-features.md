@@ -32,3 +32,4 @@ Error in `dplyr::left_join()` at rswap/R/stat.R:113:7:
 #### Sensitvivity Analysis:
 * Sensitivity to an output parameter 
 * Multiparameter sensitivity ([Equifiniality](https://en.wikipedia.org/wiki/Equifinality))
+* [GLUE](https://hess.copernicus.org/articles/22/5021/2018/)?
