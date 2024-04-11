@@ -1,19 +1,19 @@
-# A list of planned features for rswap
+A list of planned features for rswap
 
-### Features
+## Features
 * Parsing support for all SWAP files, not just the main file.
 * further SWAPtools integration (plotting)
 * Autocalibration / PEST integration
 
-#### Sensitvivity Analysis:
+### Sensitvivity Analysis:
 * Sensitivity to an output parameter 
 * Multiparameter sensitivity ([Equifiniality](https://en.wikipedia.org/wiki/Equifinality))
 * [GLUE?](https://hess.copernicus.org/articles/22/5021/2018/)? Bayesian?
 
-### Support
+## Support
 * Linux support 🔄 (*in progress*)
 
-### Package Structure
+## Package Structure
 * Make various functions such as `load_swap_output()` vectorized, ie. you can load the results of a whole scenario run with one command. should be rather 
 simple. 
 * Store SWAP.exe path in an environmental and then copy in the SWAP exe wherever the project is? More flexible, but slower.
@@ -25,14 +25,14 @@ simple.
 * Load data into package environment, to prevent the need for constant re-loading. add force=T option to reload 🔄 (*in progress*)
 * Add a safety check to the parallel runs to make sure each directory is actually a SWAP setup.
 
-### Documentation
+## Documentation
 * Vignettes (Sensitivity analysis)
 * Climate scenario vignette / infrastructure
 * Add runnable examples to all functions  🔄 (*in progress*)
 * testing infrastructure with `testthat`
 * Replace the readme with an Rmarkdown generated HTML file for things like interactive plots??
 
-### Error handling
+## Error handling
 * Add an error message for an incorrect observed variable name:
 ```
 Error in `dplyr::left_join()` at rswap/R/stat.R:113:7:
@@ -40,9 +40,9 @@ Error in `dplyr::left_join()` at rswap/R/stat.R:113:7:
 ✖ Problem with `DATE`.
 ```
 
-#### Finished (since wiki start)
+### Finished (since wiki start)
 * Parallel model runs ✔️
 * Parameter sensitivity analysis (in parallel)✔️
 
-#### Abandoned
+### Abandoned
 * custom swap_exe path support ❌ Nope, see [problem](https://github.com/moritzshore/rswap/wiki/SWAP-errors#cut-off-paths)
