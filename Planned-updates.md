@@ -1,28 +1,28 @@
 A list of planned improvements for rswap
 
 ## Features
-* Parsing support for all SWAP files, not just the main file.
+* Parsing support for all SWAP files, not just the main file. 🛑 _Required for 1.0_
 * further SWAPtools integration (plotting)
 * Autocalibration / PEST integration
 
 ### Sensitvivity Analysis:
-* Sensitivity to an output parameter 
+* Sensitivity to an output parameter 🛑 _Required for 1.0_
 * Multiparameter sensitivity ([Equifiniality](https://en.wikipedia.org/wiki/Equifinality))
 * [GLUE?](https://hess.copernicus.org/articles/22/5021/2018/)? Bayesian?
 
 ## Support
-* Linux support 🔄 (*in progress*)
+* Linux support 🔄 (*in progress*) 🛑 _Required for 1.0_
 
 ## Package Structure
 * Make various functions such as `load_swap_output()` vectorized, ie. you can load the results of a whole scenario run with one command. should be rather 
 simple. 
 * Store SWAP.exe path in an environmental and then copy in the SWAP exe wherever the project is? More flexible, but slower.
 * perfect run_swap / run_swap_parallel interaction (swap.swp file par behavior)
-* Add support for multiple variables at differing depths for autoset_output
-* Add support for reading saved runs with differing output.
-* Add "exact variable matching" and stop removing "RAIN" in io.R melt_all_runs()
-* Renovate rswap_plot_multi() to accept any variable using the new system.
-* Load data into package environment, to prevent the need for constant re-loading. add force=T option to reload 🔄 (*in progress*)
+* Add support for multiple variables at differing depths for autoset_output 🛑 _Required for 1.0_
+* Add support for reading saved runs with differing output. 
+* Add "exact variable matching" and stop removing "RAIN" in io.R melt_all_runs() 🛑 _Required for 1.0_
+* Renovate rswap_plot_multi() to accept any variable using the new system. 
+* Load data into package environment, to prevent the need for constant re-loading. add force=T option to reload 🔄 (*in progress*) 🛑 _Required for 1.0_
 * Add a safety check to the parallel runs to make sure each directory is actually a SWAP setup.
 
 ## Documentation
