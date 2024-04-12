@@ -1,5 +1,7 @@
 A list of planned improvements for rswap
 
+(should be switched to issue-based instead of wiki)
+
 ## Features
 * Parsing support for all SWAP files, not just the main file. 🛑 _Required for 1.0_
 * Loading support for all SWAP output files 🛑 _Required for 1.0_
@@ -27,6 +29,7 @@ simple.
 * Add a safety check to the parallel runs to make sure each directory is actually a SWAP setup.
 * re-name plotting functions to `plot_swap_xxxx()` to match the other naming conventions of `verb_swap_noun()`
 * Retrieve SWAP.exe and the hupselbrook data from the external `InstallPackageSwap_4.2.0` file
+* `miljotools` integration for MetNo data.
 
 ## Documentation
 * Vignettes (Sensitivity analysis)
@@ -42,6 +45,10 @@ Error in `dplyr::left_join()` at rswap/R/stat.R:113:7:
 ! Join columns in `x` must be present in the data.
 ✖ Problem with `DATE`.
 ```
+### SWAPtools integration
+* All the plotting functions should be imported (some might be less useful / compatible than others)
+* Some of the met file data functions should be imported
+* Maybe the mvg table preperation?
 
 ### Finished (since wiki start)
 * Parallel model runs ✔️ ([v0.4.0](https://github.com/moritzshore/rswap/releases/tag/0.4.0))
