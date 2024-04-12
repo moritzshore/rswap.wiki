@@ -24,6 +24,7 @@ simple.
 * Renovate rswap_plot_multi() to accept any variable using the new system. 
 * Load data into package environment, to prevent the need for constant re-loading. add force=T option to reload 🔄 (*in progress*) 🛑 _Required for 1.0_
 * Add a safety check to the parallel runs to make sure each directory is actually a SWAP setup.
+* re-name plotting functions to `plot_swap_xxxx()` to match the other naming conventions of `verb_swap_noun()`
 
 ## Documentation
 * Vignettes (Sensitivity analysis)
