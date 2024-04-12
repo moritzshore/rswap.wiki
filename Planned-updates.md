@@ -26,6 +26,7 @@ simple.
 * Load data into package environment, to prevent the need for constant re-loading. add force=T option to reload 🔄 (*in progress*) 🛑 _Required for 1.0_
 * Add a safety check to the parallel runs to make sure each directory is actually a SWAP setup.
 * re-name plotting functions to `plot_swap_xxxx()` to match the other naming conventions of `verb_swap_noun()`
+* Retrieve SWAP.exe and the hupselbrook data from the external `InstallPackageSwap_4.2.0` file
 
 ## Documentation
 * Vignettes (Sensitivity analysis)
