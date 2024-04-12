@@ -2,6 +2,7 @@ A list of planned improvements for rswap
 
 ## Features
 * Parsing support for all SWAP files, not just the main file. 🛑 _Required for 1.0_
+* Loading support for all SWAP output files 🛑 _Required for 1.0_
 * further SWAPtools integration (plotting)
 * Autocalibration / PEST integration
 
