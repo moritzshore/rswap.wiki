@@ -9,7 +9,6 @@ A list of planned improvements for rswap
 * Autocalibration / PEST integration
 
 ### Sensitvivity Analysis:
-* Sensitivity to an output parameter 🛑 _Required for 1.0_
 * Multiparameter sensitivity ([Equifiniality](https://en.wikipedia.org/wiki/Equifinality))
 * [GLUE?](https://hess.copernicus.org/articles/22/5021/2018/)? Bayesian?
 
@@ -52,6 +51,7 @@ Error in `dplyr::left_join()` at rswap/R/stat.R:113:7:
 
 ### Finished (since wiki start)
 * Parallel model runs ✔️ ([v0.4.0](https://github.com/moritzshore/rswap/releases/tag/0.4.0))
+* Sensitivity to an output parameter ✔️ _Required for 1.0_
 
 * Parameter sensitivity analysis (in parallel)✔️ ([v0.5.0](https://github.com/moritzshore/rswap/releases/tag/0.5.0))
 
