@@ -10,4 +10,6 @@ Some things with SWAP can only be dealt with using predefined databases (I think
 
 ## Doubles:
 
+* The soil property table in its entirety 
+
 ## Dates:
