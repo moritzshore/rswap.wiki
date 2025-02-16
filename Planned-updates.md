@@ -7,6 +7,8 @@ A list of planned improvements for rswap
 * Loading support for all SWAP output files 🛑 _Required for 1.0_
 * further SWAPtools integration (plotting)
 * Autocalibration / PEST integration
+* Auto-formatting of values to SWAP/Fortran format 🔄(*in progress*)
+* Parameter value validation (ie. value between 1 and 10, or file ends in .dra) 🔄(*in progress*)
 
 ### Sensitvivity Analysis:
 * Multiparameter sensitivity ([Equifiniality](https://en.wikipedia.org/wiki/Equifinality))
