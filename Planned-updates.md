@@ -22,7 +22,9 @@ A list of planned improvements for rswap
 simple. 
 * Store SWAP.exe path in an environmental and then copy in the SWAP exe wherever the project is? More flexible, but slower.
 * perfect run_swap / run_swap_parallel interaction (swap.swp file par behavior)
-* Add support for multiple variables at differing depths for autoset_output 🛑 _Required for 1.0_
+* Add support for multiple variables at differing depths for autoset_output 🛑 _Required for 1.0_ (may not be allowed:)
+![image](https://github.com/user-attachments/assets/400cf94c-5b23-4b90-a573-8cbf452247fb)
+
 * Add support for reading saved runs with differing output. 
 * Add "exact variable matching" and stop removing "RAIN" in io.R melt_all_runs() 🛑 _Required for 1.0_
 * Renovate rswap_plot_multi() to accept any variable using the new system. 
